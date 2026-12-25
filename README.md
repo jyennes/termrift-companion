@@ -5,8 +5,6 @@ apps, saved commands, and power. It runs quietly in the background and only answ
 
 ## Install
 
-> The first release here is not out yet. The links below start working when it is.
-
 **Windows:** download
 [TermRift-Companion-Windows-Setup.exe](https://github.com/jyennes/termrift-companion/releases/latest/download/TermRift-Companion-Windows-Setup.exe)
 and run it. It updates itself. The installer is not signed yet, so Windows may show an "unknown publisher" notice.
